@@ -66,6 +66,8 @@ The report writes two files to `output/reproduced/`. Each has 50,000 rows, the o
 
 ## Access and attribution
 
+I completed this project as part of **FIN-UY 3773 Machine Learning in Finance** at **New York University (NYU)** in Fall 2026. I applied the course’s methods for model validation and probability calibration to assess how prediction errors affect lending decisions.
+
 The course used a private re-split of Credit Fusion’s *Give Me Some Credit* data. The course rules prohibit sharing code or predictions with other students. The local archive, borrower records, competition instructions and generated predictions are excluded from version control.
 
 I used Codex to consolidate my original experiments, prepare the portfolio narrative and verify the rerun. The report describes the limitations of the exercise and the additional checks needed before any lending use.
